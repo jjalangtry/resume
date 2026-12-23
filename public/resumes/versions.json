@@ -1,6 +1,11 @@
 {
-  "latest": "JakobLangtryAug26.pdf",
+  "latest": "JakobLangtryDec26.pdf",
   "versions": [
+    {
+      "filename": "JakobLangtryDec26.pdf",
+      "label": "Dec '26",
+      "hash": "eca14ea3bf"
+    },
     {
       "filename": "JakobLangtryAug26.pdf",
       "label": "Aug '26",
